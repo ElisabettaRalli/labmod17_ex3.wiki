@@ -31,3 +31,25 @@
 !https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca15.PNG!
 !https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca16.PNG!
 !https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca17.PNG!
+
+**RUBINETTO**
+* **Si realizza un un cilindro con 8 lati**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto01.PNG!
+* **Si realizza un cerchio di ugual centro ma di minor raggio sulla faccia superiore con il comando _Inset_. Si estrude con _Extrude_ la faccia creata alta come il rubinetto**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto02.PNG!
+* **Si mette un _Loop_ sulla parte alta del cilindro appena creata**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto03.PNG!
+* **Si estrudono 2 facce del cilindro appena creato. Una sarà più lunga dell'altra, quella dalla quale esce l'acqua**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto04.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto05.PNG!
+* **Si mette _Crease_ uguale a 1,0 sugli spigoli selezionati nelle immagini**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto06.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto07.PNG
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto08.PNG!
+* **A questo punto possiamo smussare la figura con _Turbosmooth_ con _Iterazioni_ uguale a 3**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto09.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto10.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto11.PNG!
+
+** RUBINETTO E VASCA**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Rubinetto%20e%20Vasca.PNG!
