@@ -1,0 +1,33 @@
+* !https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/ref/VASCA.jpg!
+* **Si crea un cilindro avente 8 lati, di raggio circa 11,5 e altezza 6**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca01.PNG!
+* **Si crea un _Loop_ sulla parte bassa del cilindro**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca02.PNG!
+* **Si cancella la faccia superiore**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca03.PNG!
+* **Si selezionano le facce che si trovano sopra il Loop e le si estrudono con _Extrude_ di 1,5**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca04.PNG!
+* **Si selezionano le facce superiori**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca05.PNG!
+* **Si eliminano le facce selezionate**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca06.PNG!
+* **Con il comando _Shell_ si realizza lo spessore del bordo. Si indica _Inner Amount_ 0,5**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca07.PNG!
+* **Sulla faccia di base della vasca (selezionata) con il comando _Inset_ si realizza un cerchio che abbia lo stesso centro, ma raggio minore. Questo ci permetterà di realizzare il tappo della vasca.**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca08.PNG!
+* **Si estrude la faccia appena creata di 0,2**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca09.PNG!
+* **Si realizza un _Loop_ a metà**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca10.PNG!
+* **Si selezionano le facce che si trovano sopra il _Loop_
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca11.PNG!
+* **Si estrudono con _Extrude_ di 0,2**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca12.PNG!
+* **Si selezionano gli spigoli inferiori della vasca e si mette il loro _Crease_ a 1,0**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca13.PNG!
+* **Si selezionano gli spigoli superiori della vasca e si mette il loro _Crease_ a 1,0**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca14.PNG!
+* **Si mette il _Turbosmooth_ con le _Iterazioni_ pari a 3 e la vasca è finita.**
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca15.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca16.PNG!
+!https://github.com/ElisabettaRalli/labmod17_ex3/blob/master/img/tutorial/Vasca17.PNG!
